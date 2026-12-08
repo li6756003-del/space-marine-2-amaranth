@@ -189,6 +189,6 @@ Use the button in the Quick Start section.
 
 ---
 
-*Warhammer 40,000: Space Marine 2 · Updated 2026-12-07 · Shared under the MIT License*
+*Warhammer 40,000: Space Marine 2 · Updated 2026-12-08 · Shared under the MIT License*
 
-<!-- updated 2026-12-07 -->
+<!-- updated 2026-12-08 -->
